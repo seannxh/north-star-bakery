@@ -52,10 +52,35 @@
       <p>Price range: $25 for a small cake to $120 or more for custom orders</p>
     </section>
     </div>
+
+    <section id="favorites-feature">
+      <h2>Build Your Favorites List</h2>
+      <p>Tap the heart on anything you like. Your list is saved on this device, so it'll still be here next time you visit, and you can send it straight to a pre-order.</p>
+
+      <div class="filter-buttons" role="group" aria-label="Filter products by category">
+        <button type="button" class="filter-btn active" data-category="all">All</button>
+        <button type="button" class="filter-btn" data-category="Bread">Breads</button>
+        <button type="button" class="filter-btn" data-category="Pastry">Pastries</button>
+        <button type="button" class="filter-btn" data-category="Cake">Cakes</button>
+      </div>
+
+      <ul id="product-list" class="product-list"></ul>
+
+      <div class="favorites-box">
+        <h3>My Favorites (<span id="favorites-count">0</span>)</h3>
+        <p id="favorites-empty">No favorites yet. Tap a heart above to add one.</p>
+        <ul id="favorites-list"></ul>
+        <div class="favorites-actions">
+          <a href="contact.html" id="preorder-favorites" class="btn">Pre-order my favorites</a>
+          <button type="button" id="clear-favorites" class="btn btn-outline">Clear list</button>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>&copy; 2026 North Star Bakery. Baked fresh in the neighborhood.</p>
   </footer>
+  <script src="js/favorites.js"></script>
 </body>
 </html>
